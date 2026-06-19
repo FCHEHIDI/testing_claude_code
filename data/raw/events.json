@@ -1,0 +1,4 @@
+[
+  { "userId": "u1", "type": "login", "timestamp": 1710000000 },
+  { "userId": "u2", "type": "purchase", "timestamp": 1710000500, "payload": { "amount": 42 } }
+]
