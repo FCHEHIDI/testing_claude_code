@@ -1,0 +1,10 @@
+{
+  "name": "extend",
+  "description": "Étend un module existant en ajoutant une fonctionnalité.",
+  "prompt": "Ajoute la fonctionnalité demandée au module ciblé. Respecte l architecture existante.",
+  "arguments": [
+    { "name": "target", "required": true },
+    { "name": "feature", "required": true }
+  ],
+  "context": ["src"]
+}

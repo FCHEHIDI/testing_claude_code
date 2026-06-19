@@ -1,0 +1,7 @@
+{
+  "name": "synthesize",
+  "description": "Fusionne plusieurs sources pour produire une solution unifiée.",
+  "prompt": "Synthétise les éléments du contexte pour produire une solution cohérente, robuste et modulaire.",
+  "arguments": [{ "name": "goal", "required": true }],
+  "context": ["src", "prompts"]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "derive",
+  "description": "Dérive un type, une fonction ou une transformation à partir d un contrat ou d un fichier existant.",
+  "prompt": "Dérive la structure ou la fonction demandée à partir du contexte. Respecte les conventions du projet.",
+  "arguments": [{ "name": "input", "required": true }],
+  "context": ["prompts/data_contract.md", "src"]
+}

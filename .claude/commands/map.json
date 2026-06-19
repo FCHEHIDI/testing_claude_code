@@ -1,0 +1,6 @@
+{
+  "name": "map",
+  "description": "Construit une représentation structurée d un domaine, d un fichier ou d un dataset.",
+  "prompt": "À partir du contenu fourni, construis une représentation structurée : modèles, types, flux, invariants, relations.",
+  "arguments": [{ "name": "target", "required": true }]
+}

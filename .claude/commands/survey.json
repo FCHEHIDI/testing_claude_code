@@ -1,0 +1,7 @@
+{
+  "name": "survey",
+  "description": "Cartographie un dossier, un module ou un domaine et produit une vue d ensemble structurée.",
+  "prompt": "Analyse le contenu ciblé et fournis : 1) structure, 2) responsabilités, 3) dépendances, 4) risques, 5) points d amélioration.",
+  "arguments": [{ "name": "target", "required": true }],
+  "context": ["./"]
+}

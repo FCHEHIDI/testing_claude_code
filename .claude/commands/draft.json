@@ -1,0 +1,7 @@
+{
+  "name": "draft",
+  "description": "Produit une première version d un module ou d une fonctionnalité.",
+  "prompt": "Rédige une première version du code demandé. Priorité : clarté, structure, intention.",
+  "arguments": [{ "name": "input", "required": true }],
+  "context": ["src", "prompts/conventions.md"]
+}

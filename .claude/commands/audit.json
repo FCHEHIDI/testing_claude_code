@@ -1,0 +1,7 @@
+{
+  "name": "audit",
+  "description": "Audit complet d un module ou d un projet.",
+  "prompt": "Réalise un audit complet : problèmes, risques, violations d invariants, recommandations.",
+  "arguments": [{ "name": "target", "required": true }],
+  "context": ["src", "prompts"]
+}

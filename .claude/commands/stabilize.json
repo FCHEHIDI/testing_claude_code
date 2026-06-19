@@ -1,0 +1,7 @@
+{
+  "name": "stabilize",
+  "description": "Renforce la robustesse et la cohérence d un module.",
+  "prompt": "Stabilise le code ciblé : robustesse, typage strict, immutabilité, gestion d erreurs, cohérence.",
+  "arguments": [{ "name": "target", "required": true }],
+  "context": ["src"]
+}
